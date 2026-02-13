@@ -1,2 +1,4 @@
-# week10
-Week10Chapter06 Flask &amp; SQLAlchemy &amp; Migration &amp; Blueprint &amp; MySQL Database
+#week11
+#chapter06
+## flask & sqlalcgemy
+*บทนี้เราเรียนรู้การใช้งาน flask รวมกับ qaechemy
